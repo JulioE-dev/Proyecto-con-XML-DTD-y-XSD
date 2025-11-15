@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plataforma SYSTEM "plataforma.dtd">
+
+<plataforma fecha_publicacion="2025-11-15">
+
+    <cursos>
+        <curso id="c1" codigo="DAW">
+            <titulo>Desarrollo de Aplicaciones Web</titulo>
+            <nivel>Superior</nivel>
+            <modalidad>Presencial</modalidad>
+            <horas>2000</horas>
+            <modulos>
+                <modulo clave="M04">
+                    <nombre>Lenguajes de Marcas</nombre>
+                    <horas>120</horas>
+                </modulo>
+                <modulo clave="M06">
+                    <nombre>Desarrollo Web en Entorno Cliente</nombre>
+                    <horas>180</horas>
+                </modulo>
+            </modulos>
+        </curso>
+        <curso id="c2">
+            <titulo>Curso de Introducción a XML</titulo>
+            <nivel>Básico</nivel>
+            <modalidad>Online</modalidad>
+            <horas>40</horas>
+        </curso>
+    </cursos>
+
+    <alumnos>
+        <alumno id="a1" nif="12345678A">
+            <nombre>Ana García</nombre>
+            <email>ana.garcia@example.com</email>
+            <telefono>912345678</telefono>
+        </alumno>
+        <alumno id="a2" nif="87654321B">
+            <nombre>Luis Torres</nombre>
+            <email>luis.torres@example.com</email>
+        </alumno>
+    </alumnos>
+
+    <matriculas>
+        <matricula id="m1" alumnoRef="a1" cursoRef="c1">
+            <fecha_alta>2025-09-10</fecha_alta>
+            <estado>Activa</estado>
+        </matricula>
+        <matricula id="m2" alumnoRef="a2" cursoRef="c2">
+            <fecha_alta>2025-10-01</fecha_alta>
+            <estado>Activa</estado>
+        </matricula>
+    </matriculas>
+
+    <evaluaciones>
+        <evaluacion id="ev1" matriculaRef="m1">
+            <instrumento>Examen Parcial 1</instrumento>
+            <convocatoria>Ordinaria</convocatoria>
+            <nota>8.5</nota>
+        </evaluacion>
+        <evaluacion id="ev2" matriculaRef="m2">
+            <instrumento>Práctica Final</instrumento>
+            <convocatoria>Ordinaria</convocatoria>
+            <nota>9.2</nota>
+        </evaluacion>
+    </evaluaciones>
+
+</plataforma>
